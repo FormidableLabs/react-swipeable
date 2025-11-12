@@ -10,7 +10,7 @@ Visit the [Docs site](https://commerce.nearform.com/open-source/react-swipeable)
 
 ## License
 
-[MIT]((./LICENSE))
+[MIT](./LICENSE)
 
 ## Contributing
 
